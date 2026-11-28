@@ -26,7 +26,17 @@ prepareDesignEditor({
       undefined,
       intl.formatMessage
     );
-    const panel = new DesignVideo.VideoPanel(host, { formatMessage: intl.formatMessage });
+    const panel = new DesignVideo.VideoPanel(host, {
+      formatMessage: intl.formatMessage,
+      fetch: (input, init) => {
+        const headers = new Headers(init?.headers);
+        if (String(input).startsWith("https://api.magichour.ai/v1/") && headers.has("Authorization")) {
+          headers.set("X-MagicHour-Source", "canva");
+          init = { ...init, headers };
+        }
+        return fetch(input, init);
+      },
+    });
     createRoot(document.getElementById("root")!).render(
       <AppI18nProvider>
         <AppUiProvider>
