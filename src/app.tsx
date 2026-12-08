@@ -153,7 +153,7 @@ export function App({
             {...props}
             value={prompt}
             onChange={setPrompt}
-            maxLength={2000}
+            maxLength={10000}
             disabled={s.busy}
             placeholder={formatMessage({
               defaultMessage: "A gentle camera push in. Keep the product steady.",
