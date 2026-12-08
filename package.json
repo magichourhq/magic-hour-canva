@@ -1,7 +1,7 @@
 {
   "name": "magic-hour-canva",
   "private": true,
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Magic Hour Video app for Canva",
   "type": "module",
   "license": "MIT",
@@ -20,7 +20,7 @@
     "@canva/intents": "2.7.1",
     "@canva/platform": "2.2.3",
     "@magichourhq/browser-client": "^0.3.10",
-    "@magichourhq/editor-kit": "^0.1.5",
+    "@magichourhq/editor-kit": "^0.1.6",
     "mobx": "^6.16.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
