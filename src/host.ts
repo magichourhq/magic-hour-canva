@@ -113,7 +113,7 @@ export function canvaHost(
               url: thumbnailImageUrl,
               thumbnailUrl: thumbnailImageUrl,
               name: formatMessage({
-                defaultMessage: "Hour Video preview",
+                defaultMessage: "MH Video preview",
                 description:
                   "Name of the generated video's preview image in the user's Canva media library.",
               }),
@@ -129,7 +129,7 @@ export function canvaHost(
             mimeType: "video/mp4",
             url: result.url,
             name: formatMessage({
-              defaultMessage: "Hour Video",
+              defaultMessage: "MH Video",
               description:
                 "Label or error for reading a Canva image or inserting a generated video.",
             }),
@@ -146,7 +146,7 @@ export function canvaHost(
           ref,
           altText: {
             text: formatMessage({
-              defaultMessage: "Video generated with Hour Video",
+              defaultMessage: "Video generated with MH Video",
               description:
                 "Label or error for reading a Canva image or inserting a generated video.",
             }),

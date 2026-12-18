@@ -57,7 +57,7 @@ export function App({
   }, [s.result]);
   return (
     <div style={{ padding: 16, display: "grid", gap: 16 }}>
-      <Title size="medium">Hour Video</Title>
+      <Title size="medium">MH Video</Title>
       <Text>
         {formatMessage({
           defaultMessage: "Animate an image or start from a creative brief.",
