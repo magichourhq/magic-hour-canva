@@ -1,6 +1,6 @@
-# Hour Video for Canva
+# MH Video for Canva
 
-The Hour Video app for Canva (powered by Magic Hour), a Design Editor intent built with the Canva Apps SDK and App UI Kit. Choose an image (the one selected in the design or an uploaded PNG, JPEG or WebP) or start from a creative brief, describe the motion, and generate a short video with the [Magic Hour API](https://docs.magichour.ai). Preview the result and add it to the design as a native video.
+The MH Video app for Canva (powered by Magic Hour), a Design Editor intent built with the Canva Apps SDK and App UI Kit. Choose an image (the one selected in the design or an uploaded PNG, JPEG or WebP) or start from a creative brief, describe the motion, and generate a short video with the [Magic Hour API](https://docs.magichour.ai). Preview the result and add it to the design as a native video.
 
 The video flow comes from [`@magichourhq/editor-kit`](https://github.com/magichourhq/editor-kit), which uses [`@magichourhq/browser-client`](https://github.com/magichourhq/browser-client).
 
@@ -29,7 +29,7 @@ The app's scopes are `canva:design:content:read`, `canva:design:content:write`, 
 1. Bump `version` in `package.json` in a pull request and merge it.
 2. The Release workflow builds the app and creates a GitHub release `v<version>` with `app.js` and `messages_en.json` attached. Nothing is uploaded to Canva automatically.
 3. Download `app.js` and `messages_en.json` from the release.
-4. In the Canva Developer Portal, open the Hour Video app, upload `app.js` as the JavaScript bundle, and upload `messages_en.json` for the UI translations.
+4. In the Canva Developer Portal, open the MH Video app, upload `app.js` as the JavaScript bundle, and upload `messages_en.json` for the UI translations.
 
 ## License
 
